@@ -83,6 +83,7 @@
   &.featured {
     grid-column: span 2;
     grid-row: span 2;
+    height: 100%;
   }
   &.aven {
     background: url('@/assets/images/sites/aven.png') no-repeat;
