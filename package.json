@@ -11,7 +11,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "lint": "eslint . --fix",
-    "format": "prettier --write src/"
+    "format": "prettier --write src/",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
   },
   "dependencies": {
     "pinia": "^4.1.1",
@@ -28,6 +30,13 @@
     "globals": "^17.15.1",
     "prettier": "3.10.3",
     "vite": "^8.4.6",
-    "vite-plugin-vue-devtools": "^8.2.1"
+    "vite-plugin-vue-devtools": "^8.2.1",
+    "typescript": "^6",
+    "storybook": "^11.1.0",
+    "@storybook/vue3-vite": "^11.1.0",
+    "@chromatic-com/storybook": "latest",
+    "@storybook/addon-a11y": "^11.1.0",
+    "@storybook/addon-docs": "^11.1.0",
+    "eslint-plugin-storybook": "^11.1.0"
   }
 }
