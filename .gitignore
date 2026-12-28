@@ -1,4 +1,14 @@
-# Logs
+# build output
+dist/
+storybook-static
+
+# generated types
+.astro/
+
+# dependencies
+node_modules/
+
+# logs
 logs
 *.log
 npm-debug.log*
@@ -6,16 +16,15 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
+*storybook.log
 
-node_modules
-.DS_Store
-dist
-dist-ssr
-coverage
+# environment variables
+.env
+.env.production
 *.local
 
-/cypress/videos/
-/cypress/screenshots/
+# macOS-specific files
+.DS_Store
 
 # Editor directories and files
 .vscode/*
@@ -27,7 +36,6 @@ coverage
 *.sln
 *.sw?
 
-*.tsbuildinfo
-
-*storybook.log
-storybook-static
+# Cypress
+/cypress/videos/
+/cypress/screenshots/
