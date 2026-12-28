@@ -18,7 +18,7 @@
       </div>
     </div>
     <p>
-      <RouterLink to="/work" class="button">See my full portfolio</RouterLink>
+      <a href="/work" class="button">See my full portfolio</a>
     </p>
 
     <h2>About</h2>
@@ -35,7 +35,7 @@
       Vancouver development house.
     </p>
     <p>
-      <RouterLink to="/about" class="button">Read more about me</RouterLink>
+      <a href="/about" class="button">Read more about me</a>
     </p>
   </section>
 </template>

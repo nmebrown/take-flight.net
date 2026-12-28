@@ -1,17 +1,26 @@
 ---
 // Welcome to Astro! Everything between these triple-dash code fences
 // is your "component frontmatter". It never runs in the browser.
-console.log('This runs in your terminal, not the browser!');
+console.log('Page reloaded, console update');
+
+import HomePage from "../components/templates/HomePage.vue";
 ---
 <!-- Below is your "component template." It's just HTML, but with
     some magic sprinkled in to help you build great templates. -->
 <html>
   <body>
-    <h1>Astro test for TF</h1>
+    <HomePage />
   </body>
 </html>
+
 <style>
-  h1 {
+  h2 {
     color: orange;
+  }
+
+  @media (min-width: 1024px) {
+    .home {
+
+    }
   }
 </style>
