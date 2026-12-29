@@ -18,12 +18,12 @@ const meta = preview.meta({
   :size="size"
 />
         `,
-        language: "html",
+        language: 'html',
       },
     },
   },
 });
- 
+
 export const Primary = meta.story({
   args: {
     type: 'primary',

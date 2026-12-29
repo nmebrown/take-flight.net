@@ -37,7 +37,7 @@ export default {
     props = reactive(props);
     return {
       classes: computed(() => ({
-        'button': true,
+        button: true,
         [`button--${props.type || 'secondary'}`]: true,
         [`button--${props.size || 'medium'}`]: true,
       })),

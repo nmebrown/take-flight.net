@@ -3,7 +3,11 @@
     <div class="top-bar">
       <nav class="nav container">
         <a href="/" class="home-link">
-          <img :src="logoImg.src" alt="A logomark with lowercase T and F characters crossed with an orange feather" class="logo" />
+          <img
+            :src="logoImg.src"
+            alt="A logomark with lowercase T and F characters crossed with an orange feather"
+            class="logo"
+          />
         </a>
 
         <ul class="main-menu">
