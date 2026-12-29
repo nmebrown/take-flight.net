@@ -10,16 +10,18 @@ import { computed, reactive } from 'vue';
 import './button.css';
 
 export default {
-  name: 'my-button',
+  name: 'tfButton',
 
   props: {
     label: {
       type: String,
       required: true,
     },
-    primary: {
-      type: Boolean,
-      default: false,
+    type: {
+      type: String,
+      validator: function (value) {
+        return ['primary', 'secondary', 'link'].indexOf(value) !== -1;
+      },
     },
     size: {
       type: String,
@@ -36,8 +38,7 @@ export default {
     return {
       classes: computed(() => ({
         'button': true,
-        'button--primary': props.primary,
-        'button--secondary': !props.primary,
+        [`button--${props.type || 'secondary'}`]: true,
         [`button--${props.size || 'medium'}`]: true,
       })),
       onClick() {

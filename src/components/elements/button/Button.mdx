@@ -1,0 +1,30 @@
+import { Canvas, Meta, Controls } from '@storybook/addon-docs/blocks';
+
+import * as ButtonStories from './Button.stories';
+
+<Meta of={ButtonStories} />
+
+### Elements
+# Button
+
+A button is an interactive element typically used for submitting a form or carrying out another interaction within a contained flow. Occasionally, button styles may be used for emphasis of a primary action over other actions on a page.
+
+<Canvas of={ButtonStories.Secondary} />
+
+<Controls />
+
+## Button Types
+
+The button style can be set with a `type` property of `primary`, `secondary`, or `link` to change the style and colour of the button, where `secondary` is the default value.
+
+<Canvas of={ButtonStories.Primary} />
+<Canvas of={ButtonStories.Secondary} />
+<Canvas of={ButtonStories.Link} />
+
+## Button Sizes
+
+The button size can be set with a `size` property of `small`, `medium`, or `large`, where `medium` is the default value.
+
+<Canvas of={ButtonStories.Small} />
+<Canvas of={ButtonStories.Medium} />
+<Canvas of={ButtonStories.Large} />

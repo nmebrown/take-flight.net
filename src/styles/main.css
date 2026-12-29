@@ -97,32 +97,9 @@ a {
   padding: 2px 0;
 }
 
-.button {
-  font-family: var(--brand-base-font);
-  font-size: 16px;
-  font-weight: 600;
-  line-height: 1em;
-  text-transform: uppercase;
-  width: auto;
-
-  background: #eee;
-  border: 0;
-  border-radius: 1px;
-  color: #999;
-  margin: 0;
-  padding: 0.4em 0.8em;
-  transition: all ease 0.2s;
-}
-
 @media (hover: hover) {
   a:hover {
     border-bottom: 2px solid var(--color-text);
-  }
-
-  .button:hover {
-    background: var(--brand-orange);
-    border: 0;
-    color: #fff;
   }
 }
 
