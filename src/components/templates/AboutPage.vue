@@ -1,7 +1,7 @@
 <template>
   <section class="about container">
     <h1>About Cole</h1>
-    <img src="@/images/colebrown.png" class="picture" />
+    <img :src="authorImg.src" class="picture" />
     <p>
       Hello! My name is Cole Brown and this is my online portfolio. I'm a front-end developer from
       San Francisco, California, currently based in Vancouver, British Columbia.
@@ -33,6 +33,10 @@
     </p>
   </section>
 </template>
+
+<script setup>
+import authorImg from '@/images/colebrown.png';
+</script>
 
 <style>
 .picture {

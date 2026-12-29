@@ -1,26 +1,5 @@
 <template>
   <section class="home container">
-    <div class="showcase">
-      <div class="card featured howesound">
-        <a href="http://www.sustainablehowesound.ca" target="_blank">
-          <h4>Save the Howe Sound</h4>
-        </a>
-      </div>
-      <div class="card htc">
-        <a href="http://www.houstontrust.com" target="_blank">
-          <h4>Houston Trust Company</h4>
-        </a>
-      </div>
-      <div class="card salishsea">
-        <a href="http://www.salishseaaction.org" target="_blank">
-          <h4>Save the Salish Sea</h4>
-        </a>
-      </div>
-    </div>
-    <p>
-      <a href="/work" class="button">See my full portfolio</a>
-    </p>
-
     <h2>About</h2>
     <div class="separator"></div>
     <p>
