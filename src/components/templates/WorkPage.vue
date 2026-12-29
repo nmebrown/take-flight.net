@@ -86,35 +86,35 @@
     height: 100%;
   }
   &.aven {
-    background: url('@/assets/images/sites/aven.png') no-repeat;
+    background: url('@/images/sites/aven.png') no-repeat;
     background-size: cover;
   }
   &.bctransplant {
-    background: url('@/assets/images/sites/bctransplant.png') no-repeat;
+    background: url('@/images/sites/bctransplant.png') no-repeat;
     background-size: cover;
   }
   &.howesound {
-    background: url('@/assets/images/sites/howesound.png') no-repeat;
+    background: url('@/images/sites/howesound.png') no-repeat;
     background-size: cover;
   }
   &.htc {
-    background: url('@/assets/images/sites/htc.png') no-repeat;
+    background: url('@/images/sites/htc.png') no-repeat;
     background-size: cover;
   }
   &.noomii {
-    background: url('@/assets/images/sites/noomii.png') no-repeat;
+    background: url('@/images/sites/noomii.png') no-repeat;
     background-size: cover;
   }
   &.salishsea {
-    background: url('@/assets/images/sites/salishsea.png') no-repeat;
+    background: url('@/images/sites/salishsea.png') no-repeat;
     background-size: cover;
   }
   &.tal {
-    background: url('@/assets/images/sites/tal.png') no-repeat;
+    background: url('@/images/sites/tal.png') no-repeat;
     background-size: cover;
   }
   &.tf {
-    background: url('@/assets/images/sites/tf.png') no-repeat;
+    background: url('@/images/sites/tf.png') no-repeat;
     background-size: cover;
   }
 }

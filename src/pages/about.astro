@@ -1,0 +1,10 @@
+---
+import SiteLayout from '@/layouts/SiteLayout.astro';
+import AboutPage from "@/components/templates/AboutPage.vue";
+
+console.log('About page loaded');
+---
+<SiteLayout>
+  <title slot="head">About | Take Flight</title>
+  <AboutPage />
+</SiteLayout>

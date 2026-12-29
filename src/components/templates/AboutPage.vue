@@ -1,7 +1,7 @@
 <template>
   <section class="about container">
     <h1>About Cole</h1>
-    <img src="@/assets/images/colebrown.png" class="picture" />
+    <img src="@/images/colebrown.png" class="picture" />
     <p>
       Hello! My name is Cole Brown and this is my online portfolio. I'm a front-end developer from
       San Francisco, California, currently based in Vancouver, British Columbia.
@@ -29,7 +29,7 @@
 
     <p>
       I'm available now! Please download a copy of my resume or
-      <a href="contact.html">contact me</a> today!
+      <a href="/contact">contact me</a> today!
     </p>
   </section>
 </template>

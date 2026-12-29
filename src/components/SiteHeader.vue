@@ -3,14 +3,14 @@
     <div class="top-bar">
       <nav class="nav container">
         <a href="/" class="home-link">
-          <img src="@/assets/images/logo.png" class="logo" />
+          <img src="@/images/logo.png" class="logo" />
         </a>
 
         <ul class="main-menu">
-          <li><RouterLink to="/">Home</RouterLink></li>
-          <li><RouterLink to="/about">About</RouterLink></li>
-          <li><RouterLink to="/work">Work</RouterLink></li>
-          <li><RouterLink to="/contact">Contact</RouterLink></li>
+          <li><a href="/">Home</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/work">Work</a></li>
+          <li><a href="/contact">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -22,10 +22,8 @@
 </template>
 
 <style>
-@import '@/assets/base.css';
-
 header {
-  background: var(--brand-blue) url('@/assets/images/background.jpg') 50% 10% no-repeat;
+  background: var(--brand-blue) url('@/images/background.jpg') 50% 10% no-repeat;
   background-size: cover;
   padding: 0 0 3em;
 }

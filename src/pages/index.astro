@@ -1,26 +1,10 @@
 ---
-// Welcome to Astro! Everything between these triple-dash code fences
-// is your "component frontmatter". It never runs in the browser.
-console.log('Page reloaded, console update');
+import SiteLayout from '@/layouts/SiteLayout.astro';
+import HomePage from "@/components/templates/HomePage.vue";
 
-import HomePage from "../components/templates/HomePage.vue";
+console.log('Homepage loaded');
 ---
-<!-- Below is your "component template." It's just HTML, but with
-    some magic sprinkled in to help you build great templates. -->
-<html>
-  <body>
-    <HomePage />
-  </body>
-</html>
-
-<style>
-  h2 {
-    color: orange;
-  }
-
-  @media (min-width: 1024px) {
-    .home {
-
-    }
-  }
-</style>
+<SiteLayout>
+  <title slot="head">Welcome | Take Flight</title>
+  <HomePage />
+</SiteLayout>
