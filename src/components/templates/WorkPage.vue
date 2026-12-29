@@ -69,7 +69,7 @@
     color: var(--brand-dkblue);
     font-weight: bold;
     margin: 0;
-    padding: .8em 1em;
+    padding: 0.8em 1em;
     position: absolute;
     bottom: 0;
     width: 100%;
