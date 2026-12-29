@@ -1,7 +1,7 @@
 :root {
   /* custom variables */
-  --brand-base-font: 'Source Sans Pro', Helvetica, Arial, sans-serif;
-  --brand-header-font: 'Raleway', Verdana, sans-serif;
+  --brand-base-font: 'Outfit', sans-serif;
+  --brand-header-font: 'Spectral', serif;
 
   --brand-orange: #ef7700;
   --brand-blue: #547079;
