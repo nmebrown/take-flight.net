@@ -32,44 +32,62 @@ body {
 
 /* Headings */
 h1,
+.h1,
 h2,
+.h2,
 h3,
+.h3,
 h4,
+.h4,
 h5,
-h6 {
+.h5,
+h6,
+.h6 {
   color: var(--color-text);
-  font-family: var(--brand-header-font);
-  font-weight: 300;
-  font-style: italic;
+  font-family: var(--brand-base-font);
+  font-weight: 700;
   line-height: 1.2;
   margin: 0;
 }
 
-h1 {
-  border-bottom: 2px solid #eee;
+h1,
+.h1,
+h2,
+.h2 {
   color: var(--brand-orange);
+  font-family: var(--brand-header-font);
+  font-style: italic;
+  letter-spacing: -0.04em;
+  margin-bottom: 8px;
+}
+
+h1,
+.h1 {
+  font-size: 48px;
+}
+
+h2,
+.h2 {
   font-size: 42px;
-  margin: 0 0 0.5em;
 }
 
-h2 {
-  color: var(--brand-orange);
-  font-size: 36px;
-}
-
-h3 {
+h3,
+.h3 {
   font-size: 32px;
 }
 
-h4 {
+h4,
+.h4 {
   font-size: 28px;
 }
 
-h5 {
+h5,
+.h5 {
   font-size: 24px;
 }
 
-h6 {
+h6,
+.h6 {
   font-size: 20px;
 }
 
@@ -90,15 +108,15 @@ small,
 /* Link styles */
 a {
   border-bottom: 2px solid transparent;
-  text-decoration: none;
   color: var(--brand-orange);
+  padding: 2px 0 0;
+  text-decoration: none;
   transition: 0.2s;
-  padding: 2px 0;
 }
 
 @media (hover: hover) {
   a:hover {
-    border-bottom: 2px solid var(--color-text);
+    border-color: var(--color-text);
   }
 }
 
