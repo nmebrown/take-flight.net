@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@astrojs/vue": "^7.1.7",
-    "astro": "^7.5.4"
+    "astro": "^7.5.5"
   },
   "devDependencies": {
     "@chromatic-com/storybook": "^5.6.2",
@@ -26,7 +26,7 @@
     "@storybook/addon-docs": "^11.1.2",
     "@storybook/vue3-vite": "^11.1.2",
     "@vitejs/plugin-vue": "^6.1.2",
-    "@vitejs/plugin-vue-jsx": "^5.0.1",
+    "@vitejs/plugin-vue-jsx": "^5.1.8",
     "@vue/eslint-config-prettier": "^10.2.0",
     "eslint": "^10.17.0",
     "eslint-plugin-storybook": "^11.1.2",
