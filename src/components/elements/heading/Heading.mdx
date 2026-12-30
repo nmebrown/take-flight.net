@@ -1,0 +1,25 @@
+import { Canvas, Meta, Controls } from '@storybook/addon-docs/blocks';
+
+import * as HeadingStories from './Heading.stories';
+
+<Meta of={HeadingStories} />
+
+### Elements
+
+# Headings
+
+The heading component provides the semantic element for printing the heading for a new section of content. If you are not trying to use a semantic header but still access the heading styles, you can set the `is-semantic` property to `false` and it will use class-based styles instead.
+
+<Canvas of={HeadingStories.Heading1} />
+
+<Controls />
+
+## Heading Types
+
+The heading component size can be set with the `heading-type` property of `h1` through to `h6`, cooresponding to the semantic HTML values. `h4` is the default value.
+
+<Canvas of={HeadingStories.Heading2} />
+<Canvas of={HeadingStories.Heading3} />
+<Canvas of={HeadingStories.Heading4} />
+<Canvas of={HeadingStories.Heading5} />
+<Canvas of={HeadingStories.Heading6} />

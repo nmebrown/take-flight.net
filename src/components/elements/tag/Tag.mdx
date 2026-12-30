@@ -1,0 +1,30 @@
+import { Canvas, Meta, Controls } from '@storybook/addon-docs/blocks';
+
+import * as TagStories from './Tag.stories';
+
+<Meta of={TagStories} />
+
+### Elements
+
+# Tags
+
+A tag is an meta element used to categorize and group related pieces of content.
+
+<Canvas of={TagStories.Primary} />
+
+<Controls />
+
+## Tag Themes
+
+The tag theme can be set with a `theme` property of `primary` or `secondary`. `primary` is the default value.
+
+<Canvas of={TagStories.Primary} />
+<Canvas of={TagStories.Secondary} />
+
+## Tag Sizes
+
+The tag size can be set with a `size` property of `small`, `medium`, or `large` to change the appearance of the tag. `medium` is the default value.
+
+<Canvas of={TagStories.Small} />
+<Canvas of={TagStories.Medium} />
+<Canvas of={TagStories.Large} />

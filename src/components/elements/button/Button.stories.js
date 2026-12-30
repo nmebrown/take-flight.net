@@ -26,42 +26,42 @@ const meta = preview.meta({
 
 export const Primary = meta.story({
   args: {
-    type: 'primary',
     label: 'Button',
+    type: 'primary',
   },
 });
 
 export const Secondary = meta.story({
   args: {
-    type: 'secondary',
     label: 'Button',
+    type: 'secondary',
   },
 });
 
 export const Link = meta.story({
   args: {
-    type: 'link',
     label: 'Link',
+    type: 'link',
   },
 });
 
 export const Small = meta.story({
   args: {
-    size: 'small',
     label: 'Button',
+    size: 'small',
   },
 });
 
 export const Medium = meta.story({
   args: {
-    size: 'medium',
     label: 'Button',
+    size: 'medium',
   },
 });
 
 export const Large = meta.story({
   args: {
-    size: 'large',
     label: 'Button',
+    size: 'large',
   },
 });

@@ -1,50 +1,47 @@
 <template>
-  <button type="button" :class="classes" @click="onClick">
+  <button type="button" :class="['button', classes]" @click="onClick">
     {{ label }}
   </button>
 </template>
 
 <script>
-import { computed, reactive } from 'vue';
-
-import './button.css';
-
 export default {
-  name: 'tfButton',
+  name: 'tf-button',
+};
+</script>
 
-  props: {
-    label: {
-      type: String,
-      required: true,
-    },
-    type: {
-      type: String,
-      validator: function (value) {
-        return ['primary', 'secondary', 'link'].indexOf(value) !== -1;
-      },
-    },
-    size: {
-      type: String,
-      validator: function (value) {
-        return ['small', 'medium', 'large'].indexOf(value) !== -1;
-      },
+<script setup>
+import { computed } from 'vue';
+
+import './_button.css';
+
+const props = defineProps({
+  label: {
+    type: String,
+    required: true,
+  },
+  type: {
+    type: String,
+    validator: function (value) {
+      return ['primary', 'secondary', 'link'].indexOf(value) !== -1;
     },
   },
-
-  emits: ['click'],
-
-  setup(props, { emit }) {
-    props = reactive(props);
-    return {
-      classes: computed(() => ({
-        button: true,
-        [`button--${props.type || 'secondary'}`]: true,
-        [`button--${props.size || 'medium'}`]: true,
-      })),
-      onClick() {
-        emit('click');
-      },
-    };
+  size: {
+    type: String,
+    validator: function (value) {
+      return ['small', 'medium', 'large'].indexOf(value) !== -1;
+    },
   },
+});
+
+const emit = defineEmits(['click']);
+
+const classes = computed(() => ({
+  [`button--${props.type || 'secondary'}`]: true,
+  [`button--${props.size || 'medium'}`]: true,
+}));
+
+const onClick = () => {
+  emit('click');
 };
 </script>
