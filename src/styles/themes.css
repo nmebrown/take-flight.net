@@ -1,0 +1,53 @@
+:root {
+  --base-font: 'Outfit', sans-serif;
+  --header-font: 'Spectral', serif;
+
+  /* Common colours */
+  --white: #fff;
+  --black: #222; 
+
+  --color-bg: var(--white);
+  --color-bg-contrast: var(--vt-c-white-mute);
+  --color-bg-inverse: var(--vt-c-white-soft);
+  --color-bg-primary: #ef7700;
+  --color-bg-secondary: #547079;
+
+  --color-border: var(--vt-c-divider-light-2);
+  --color-border-hover: var(--vt-c-divider-light-1);
+
+  --color-text: var(--black);
+  --color-text-contrast: var(--vt-c-text-light-1);
+  --color-text-inverse: var(--vt-c-text-light-1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: var(--black);
+    --color-bg-contrast: var(--vt-c-white-mute);
+    --color-bg-inverse: var(--vt-c-white-soft);
+    --color-bg-primary: #ef7700;
+    --color-bg-secondary: #547079;
+
+    --color-border: var(--vt-c-divider-light-2);
+    --color-border-hover: var(--vt-c-divider-light-1);
+
+    --color-text: var(--white);
+    --color-text-contrast: var(--white);
+    --color-text-inverse: var(--white);
+  }
+}
+
+.kestrel {
+  --color-bg: #fffcf8;
+  --color-bg-contrast: #ffecd1;
+  --color-bg-inverse: #78290f;
+  --color-bg-primary: #ef7700;
+  --color-bg-secondary: #547079;
+
+  --color-border: var(--vt-c-divider-light-2);
+  --color-border-hover: var(--vt-c-divider-light-1);
+
+  --color-text: #001524;
+  --color-text-contrast: #003c67;
+  --color-text-inverse: var(--white);
+}

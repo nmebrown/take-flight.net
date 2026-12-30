@@ -1,13 +1,17 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
-  min-height: 100vh;
+  background: var(--color-bg);
   color: var(--color-text);
-  background: var(--color-background);
   transition:
     color 0.5s,
     background-color 0.5s;
-  line-height: 1.6;
   font-family: var(
-    --brand-base-font,
+    --base-font,
     Inter,
     -apple-system,
     BlinkMacSystemFont,
@@ -23,11 +27,13 @@ body {
   );
   font-size: 18px;
   font-weight: 400;
+  line-height: 1.6;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   margin: 0;
   padding: 0;
+  min-height: 100vh;
 }
 
 p {
@@ -50,7 +56,7 @@ small,
 /* Link styles */
 a {
   border-bottom: 2px solid transparent;
-  color: var(--brand-orange);
+  color: var(--color-bg-primary);
   padding: 2px 0 0;
   text-decoration: none;
   transition: 0.2s;
@@ -75,8 +81,8 @@ h5,
 .h5,
 h6,
 .h6 {
-  color: var(--color-text);
-  font-family: var(--brand-base-font);
+  color: var(--color-text-contrast);
+  font-family: var(--base-font);
   font-weight: 700;
   line-height: 1.2;
   margin: 0;
@@ -86,8 +92,7 @@ h1,
 .h1,
 h2,
 .h2 {
-  color: var(--brand-orange);
-  font-family: var(--brand-header-font);
+  font-family: var(--header-font);
   font-style: italic;
   letter-spacing: -0.04em;
   margin-bottom: 8px;
@@ -124,11 +129,10 @@ h6,
 }
 
 
-
-
-
 /* Layout styles */
 .site-layout {
+  background: var(--color-bg);
+  color: var(--color-text);
   display: flex;
   flex-flow: column nowrap;
   min-height: 100vh;
@@ -142,7 +146,7 @@ h6,
 }
 
 .separator {
-  border-bottom: 2px solid #fff;
+  border-bottom: 2px solid var(--white);
   margin: 1em 0 2em;
 }
 

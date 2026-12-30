@@ -31,13 +31,12 @@ import logoImg from '@/images/logo.png';
 
 <style>
 header {
-  background: var(--brand-blue) url('@/images/background.jpg') 50% 10% no-repeat;
-  background-size: cover;
+  background-color: var(--color-bg-inverse);
   padding: 0 0 3em;
 }
 
 .top-bar {
-  background: rgba(255, 255, 255, 0.6);
+  background-color: rgba(255, 255, 255, 0.6);
   margin: 0 0 3em;
   padding: 1em;
   width: 100%;
@@ -68,7 +67,7 @@ header {
 }
 
 .main-menu a {
-  color: var(--brand-blue);
+  color: var(--color-bg-primary);
   font-weight: 600;
   text-decoration: none;
   text-transform: uppercase;
@@ -82,27 +81,19 @@ header {
 }
 
 .main-menu a:hover {
-  background: #fff;
+  background-color: var(--white);
   border: 0;
-}
-
-.main-menu a.router-link-exact-active {
-  color: var(--color-text);
 }
 
 .intro {
   border: 0;
-  color: var(--brand-dkblue);
-  font-family: var(--brand-header-font);
+  color: var(--color-text-inverse);
+  font-family: var(--header-font);
   font-size: 48px;
   line-height: 1.2;
   margin: 0;
   text-align: center;
   text-shadow: 0 1px 1px rgba(255, 255, 255, 0.6);
-
-  & span {
-    color: var(--brand-blue);
-  }
 }
 
 @media (min-width: 1024px) {

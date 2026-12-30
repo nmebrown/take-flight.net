@@ -9,8 +9,7 @@
 
 <style>
 footer {
-  background: #ccc url('@/images/background.jpg') 50% 100% no-repeat;
-  background-size: cover;
+  background-color: var(--color-bg-inverse);
   padding: 4em 1em 1em;
   margin-top: auto;
 }
@@ -20,11 +19,11 @@ footer {
   line-height: 24px;
   text-align: right;
   width: 100%;
-  color: var(--text-color);
+  color: var(--color-text-inverse);
   text-transform: uppercase;
 }
 
 .brand span {
-  color: rgba(255, 255, 255, 0.8);
+  color: rgba(255, 255, 255, 0.5);
 }
 </style>
