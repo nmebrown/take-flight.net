@@ -30,6 +30,38 @@ body {
   padding: 0;
 }
 
+p {
+  margin: 0 0 1em;
+}
+
+b, strong {
+  font-weight: 700;
+}
+
+blockquote {
+  font-size: 32px;
+}
+
+small,
+.small {
+  font-size: 12px;
+}
+
+/* Link styles */
+a {
+  border-bottom: 2px solid transparent;
+  color: var(--brand-orange);
+  padding: 2px 0 0;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+@media (hover: hover) {
+  a:hover {
+    border-color: var(--color-text);
+  }
+}
+
 /* Headings */
 h1,
 .h1,
@@ -91,34 +123,9 @@ h6,
   font-size: 20px;
 }
 
-/* Font styles */
-p {
-  margin: 0 0 1em;
-}
 
-blockquote {
-  font-size: 32px;
-}
 
-small,
-.small {
-  font-size: 12px;
-}
 
-/* Link styles */
-a {
-  border-bottom: 2px solid transparent;
-  color: var(--brand-orange);
-  padding: 2px 0 0;
-  text-decoration: none;
-  transition: 0.2s;
-}
-
-@media (hover: hover) {
-  a:hover {
-    border-color: var(--color-text);
-  }
-}
 
 /* Layout styles */
 .site-layout {

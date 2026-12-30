@@ -94,11 +94,15 @@ header {
   border: 0;
   color: var(--brand-dkblue);
   font-family: var(--brand-header-font);
-  font-size: 30px;
+  font-size: 48px;
   line-height: 1.2;
   margin: 0;
   text-align: center;
   text-shadow: 0 1px 1px rgba(255, 255, 255, 0.6);
+
+  & span {
+    color: var(--brand-blue);
+  }
 }
 
 @media (min-width: 1024px) {
@@ -108,10 +112,6 @@ header {
 
   .top-bar {
     margin: 0 0 4em;
-  }
-
-  .intro {
-    font-size: 42px;
   }
 }
 </style>
