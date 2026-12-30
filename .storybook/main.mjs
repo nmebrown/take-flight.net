@@ -5,6 +5,11 @@ export default defineMain({
     "../src/**/*.mdx",
     "../src/**/*.stories.@(js|jsx|mjs|ts|tsx)"
   ],
+  "storySorts": [
+    {
+      method:  'alphabetical',
+    },
+  ],
   "addons": [
     "@chromatic-com/storybook",
     "@storybook/addon-a11y",
