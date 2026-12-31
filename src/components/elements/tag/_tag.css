@@ -34,10 +34,12 @@
 /* Tag Types */
 .tag--primary {
   background-color: var(--color-primary);
+  border-color: var(--color-primary);
   color: var(--color-text-inverse);
 }
 
 .tag--secondary {
   background-color: var(--color-secondary);
+  border-color: var(--color-secondary);
   color: var(--color-text-inverse);
 }

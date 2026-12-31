@@ -110,8 +110,8 @@
     <h5>Tags</h5>
 
     <div class="button-group">
-      <tfTag :label="'Primary tag'" type="primary" />
-      <tfTag :label="'Secondary tag'" type="secondary" />
+      <tfTag :label="'Primary tag'" theme="primary" />
+      <tfTag :label="'Secondary tag'" theme="secondary" />
     </div>
 
     <hr />
