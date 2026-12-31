@@ -1,0 +1,18 @@
+services:
+  astro:
+    build: .
+    command: npm run dev -- --host
+    volumes:
+      - .:/usr/app/
+      - /usr/app/node_modules
+    ports:
+      - "4321:4321"
+
+  storybook:
+    build: .
+    command: npm run storybook -- --host 0.0.0.0
+    volumes:
+      - .:/usr/app/
+      - /usr/app/node_modules
+    ports:
+      - "6006:6006"
