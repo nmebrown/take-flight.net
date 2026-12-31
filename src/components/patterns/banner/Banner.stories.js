@@ -27,7 +27,8 @@ const meta = preview.meta({
 export const Default = meta.story({
   args: {
     title: 'Banner on default theme',
-    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed congue mi vitae nisi dictum, ac pellentesque dolor sodales. Praesent non magna faucibus, gravida nisl et, dapibus ex. In pharetra ante ante, vel pharetra metus vulputate sit amet. Sed ullamcorper risus urna, vitae pretium enim cursus auctor. Curabitur ut orci orci.',
+    description:
+      'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed congue mi vitae nisi dictum, ac pellentesque dolor sodales. Praesent non magna faucibus, gravida nisl et, dapibus ex. In pharetra ante ante, vel pharetra metus vulputate sit amet. Sed ullamcorper risus urna, vitae pretium enim cursus auctor. Curabitur ut orci orci.',
     meta: 'A small meta string',
     theme: 'default',
   },
@@ -36,7 +37,8 @@ export const Default = meta.story({
 export const Primary = meta.story({
   args: {
     title: 'Banner on primary theme',
-    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed congue mi vitae nisi dictum, ac pellentesque dolor sodales. Praesent non magna faucibus, gravida nisl et, dapibus ex. In pharetra ante ante, vel pharetra metus vulputate sit amet. Sed ullamcorper risus urna, vitae pretium enim cursus auctor. Curabitur ut orci orci.',
+    description:
+      'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed congue mi vitae nisi dictum, ac pellentesque dolor sodales. Praesent non magna faucibus, gravida nisl et, dapibus ex. In pharetra ante ante, vel pharetra metus vulputate sit amet. Sed ullamcorper risus urna, vitae pretium enim cursus auctor. Curabitur ut orci orci.',
     meta: 'A small meta string',
     theme: 'primary',
   },
@@ -45,9 +47,9 @@ export const Primary = meta.story({
 export const Secondary = meta.story({
   args: {
     title: 'Banner on secondary theme',
-    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed congue mi vitae nisi dictum, ac pellentesque dolor sodales. Praesent non magna faucibus, gravida nisl et, dapibus ex. In pharetra ante ante, vel pharetra metus vulputate sit amet. Sed ullamcorper risus urna, vitae pretium enim cursus auctor. Curabitur ut orci orci.',
+    description:
+      'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed congue mi vitae nisi dictum, ac pellentesque dolor sodales. Praesent non magna faucibus, gravida nisl et, dapibus ex. In pharetra ante ante, vel pharetra metus vulputate sit amet. Sed ullamcorper risus urna, vitae pretium enim cursus auctor. Curabitur ut orci orci.',
     meta: 'A small meta string',
     theme: 'secondary',
   },
 });
-

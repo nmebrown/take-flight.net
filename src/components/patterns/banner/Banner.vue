@@ -19,7 +19,7 @@ export default {
 <script setup>
 import { computed } from 'vue';
 
-import Heading from "@/components/elements/heading/Heading.vue";
+import Heading from '@/components/elements/heading/Heading.vue';
 
 import './_banner.css';
 

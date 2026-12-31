@@ -40,7 +40,8 @@ p {
   margin: 0 0 1em;
 }
 
-b, strong {
+b,
+strong {
   font-weight: 700;
 }
 
@@ -146,5 +147,6 @@ hr {
 }
 
 @media (min-width: 1024px) {
-  .main {}
+  .main {
+  }
 }

@@ -1,11 +1,12 @@
 <template>
-  <Banner theme="primary">
+  <tfBanner theme="primary">
     <h1 class="banner__title">Welcome, <a>kestrel</a></h1>
     <p>Portfolio & design system showcase for Cole Brown</p>
-  </Banner>
+  </tfBanner>
 
-  <section class="container">
-    <h2>About</h2>
+  <tfBanner :title="'A living design system for Take Flight'" theme="default" />
+
+  <tfBanner :title="'About Cole'" theme="secondary">
     <p>
       I have over 15 years of web design experience and am always looking for new opportunities to
       expand my skills. I specialize in creating custom Drupal and Wordpress themes for non-profit
@@ -17,12 +18,11 @@
       <a href="http://www.raisedeyebrow.com" target="_blank">Raised Eyebrow Web Studio</a>, a local
       Vancouver development house.
     </p>
-    <p>
-      <a href="/about" class="button">Read more about me</a>
-    </p>
-  </section>
+    <tfButton :label="'Read more'" :link="'/about'" type="primary" />
+  </tfBanner>
 </template>
 
 <script setup>
-import Banner from "@/components/patterns/banner/Banner.vue";
+import tfButton from '@/components/elements/button/Button.vue';
+import tfBanner from '@/components/patterns/banner/Banner.vue';
 </script>

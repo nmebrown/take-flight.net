@@ -26,7 +26,7 @@ import logoImg from '@/images/logo.png';
 <style>
 .header {
   background-color: var(--color-bg);
-  padding: .6em var(--gap-l);
+  padding: 0.6em var(--gap-l);
   width: 100%;
 }
 
