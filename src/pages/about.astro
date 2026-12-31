@@ -1,10 +1,23 @@
 ---
 import SiteLayout from '@/layouts/SiteLayout.astro';
-import AboutPage from "@/components/templates/AboutPage.vue";
+import PageTemplate from "@/components/templates/PageTemplate.vue";
+
+import * as aboutPage from '@/pages/about.md';
+const compiledPage = await aboutPage.compiledContent();
+
+import authorImg from '@/images/colebrown.png';
 
 console.log('About page loaded');
 ---
 <SiteLayout>
-  <title slot="head">About | Take Flight</title>
-  <AboutPage />
+  <title slot="head">About Cole | Take Flight</title>
+  <PageTemplate
+    title={aboutPage.frontmatter.title}
+    description={aboutPage.frontmatter.description}
+  >
+    <section class="container">
+      <img src={authorImg.src} class="picture" />
+      <Fragment set:html={compiledPage} />
+    </section>
+  </PageTemplate>
 </SiteLayout>

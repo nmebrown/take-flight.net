@@ -1,7 +1,5 @@
 <template>
   <section class="work container">
-    <h1>Past Projects</h1>
-
     <div class="showcase">
       <div class="card featured howesound">
         <a href="http://www.sustainablehowesound.ca" target="_blank">
@@ -49,27 +47,24 @@
 .showcase {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-  grid-gap: 20px;
+  grid-gap: var(--gap-l);
   margin: 0;
-  margin-bottom: 1em;
+  margin-bottom: var(--gap-l);
 }
 
 .card {
   aspect-ratio: 16 / 9;
-  background: #ddd;
-  border: 2px solid #eee;
-  border-radius: 1px;
+  background-color: var(--color-bg-contrast);
   cursor: pointer;
   margin: 0;
   position: relative;
   width: 100%;
 
   h4 {
-    background: rgba(238, 238, 238, 0.95);
-    color: var(--brand-dkblue);
-    font-weight: bold;
+    background: var(--color-bg-contrast);
+    color: var(--color-secondary);
     margin: 0;
-    padding: 0.8em 1em;
+    padding: var(--gap-s) var(--gap-m);
     position: absolute;
     bottom: 0;
     width: 100%;
@@ -77,7 +72,7 @@
   }
 
   &:hover h4 {
-    background: #fff;
+    background: var(--white);
   }
 
   &.featured {
