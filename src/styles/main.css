@@ -81,7 +81,7 @@ h6,
   font-family: var(--base-font);
   font-weight: 700;
   line-height: 1.2;
-  margin: 0;
+  margin: 0 0 var(--gap-xs);
 }
 
 h1,
@@ -91,7 +91,7 @@ h2,
   font-family: var(--header-font);
   font-style: italic;
   letter-spacing: -0.04em;
-  margin-bottom: 8px;
+  margin-bottom: var(--gap-s);
 }
 
 h1,
@@ -127,7 +127,7 @@ h6,
 hr {
   border: 0;
   border-bottom: 2px solid var(--color-text-contrast);
-  margin: 2em 0;
+  margin: var(--gap-l) 0;
 }
 
 /* Layout styles */
@@ -141,7 +141,7 @@ hr {
 
 .container {
   max-width: 1240px;
-  padding: 2em;
+  padding: var(--gap-l);
   width: 100%;
 }
 

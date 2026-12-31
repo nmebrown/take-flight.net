@@ -1,5 +1,5 @@
 .banner {
-  padding: 4em 2em;
+  padding: calc(var(--gap-l) * 2) var(--gap-l);
 }
 
 .banner__meta {

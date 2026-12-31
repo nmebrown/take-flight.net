@@ -1,6 +1,5 @@
-.button {
+.tag {
   display: inline-block;
-  cursor: pointer;
   font-family: var(--brand-base-font);
   font-weight: 700;
   line-height: 1.2;
@@ -8,65 +7,37 @@
   text-transform: uppercase;
   width: auto;
 
-  background: #eee;
+  background: var(--color-bg-contrast);
   border: 1px solid currentColor;
   border-radius: 4px;
-  color: var(--brand-blue);
+  color: var(--color-text-contrast);
   margin: 0;
-  padding: 0.4em 0.8em;
-  transition: all ease 0.2s;
+  padding: 8px 16px;
 }
 
-/* Button Sizes */
-.button--small {
+/* Tag Sizes */
+.tag--small {
+  padding: 4px 8px;
+  font-size: 10px;
+}
+
+.tag--medium {
   padding: 8px 16px;
   font-size: 12px;
 }
 
-.button--medium {
+.tag--large {
   padding: 12px 24px;
   font-size: 14px;
 }
 
-.button--large {
-  padding: 16px 32px;
-  font-size: 16px;
+/* Tag Types */
+.tag--primary {
+  background-color: var(--color-primary);
+  color: var(--color-text-inverse);
 }
 
-/* Button Types */
-.button--primary {
-  background-color: var(--brand-blue);
-  color: #fff;
-}
-
-.button--secondary {
-  background-color: #fff;
-  border-color: var(--brand-blue);
-  color: var(--brand-dkblue);
-}
-
-.button--link {
-  background-color: transparent;
-  border: 0;
-  border-bottom: 2px solid transparent;
-  border-radius: 0;
-  color: var(--brand-dkblue);
-  padding: 0 2px;
-}
-
-@media (hover: hover) {
-  .button--primary:hover {
-    background-color: var(--brand-dkblue);
-    color: #fff;
-  }
-
-  .button--secondary:hover {
-    background-color: var(--brand-blue);
-    color: #fff;
-  }
-
-  .button--link:hover {
-    background-color: transparent;
-    border-bottom: 2px solid var(--brand-blue);
-  }
+.tag--secondary {
+  background-color: var(--color-secondary);
+  color: var(--color-text-inverse);
 }

@@ -26,7 +26,7 @@ import logoImg from '@/images/logo.png';
 <style>
 .header {
   background-color: var(--color-bg);
-  padding: .6em 2em;
+  padding: .6em var(--gap-l);
   width: 100%;
 }
 
@@ -42,14 +42,14 @@ import logoImg from '@/images/logo.png';
   border-radius: 50%;
   display: block;
   height: auto;
-  width: 100px;
+  width: 78px;
   position: absolute;
   top: -8px;
 }
 
 .main-menu {
   display: flex;
-  grid-gap: 20px;
+  grid-gap: var(--gap-m);
   list-style: none;
   margin: 0;
   margin-left: auto;
@@ -66,22 +66,12 @@ import logoImg from '@/images/logo.png';
   border: 0;
   display: block;
   margin: 0;
-  padding: 0.5em 1em;
+  padding: 0.5em var(--gap-m);
   transition: all ease 0.2s;
 }
 
 .main-menu a:hover {
   background-color: var(--white);
   border: 0;
-}
-
-@media (min-width: 1024px) {
-  header {
-    padding: 0 0 4em;
-  }
-
-  .top-bar {
-    margin: 0 0 4em;
-  }
 }
 </style>

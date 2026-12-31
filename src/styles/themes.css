@@ -2,6 +2,12 @@
   --base-font: 'Outfit', sans-serif;
   --header-font: 'Spectral', serif;
 
+  --gap-xs: 4px;
+  --gap-s: 8px;
+  --gap-m: 16px;
+  --gap-l: 24px;
+  --gap-xl: 32px;
+
   /* Common colours */
   --white: #fff;
   --black: #222; 
@@ -44,7 +50,7 @@
   --color-bg: #f5eadb;
   --color-bg-contrast: #fffcf8;
   --color-bg-primary: #78290f;
-  --color-bg-secondary: #15616d;
+  --color-bg-secondary: #0d3d45;
 
   --color-text: #541d0a;
   --color-text-contrast: #882e10;
@@ -52,7 +58,9 @@
   --color-text-inverse-contrast: var(--color-bg);
 
   --color-primary: #ff7d00;
+  --color-primary-hover: #ff7d00;
   --color-secondary: #15616d;
+  --color-secondary-hover: #15616d;
 
   --color-border: var(--vt-c-divider-light-2);
   --color-border-hover: var(--vt-c-divider-light-1);
