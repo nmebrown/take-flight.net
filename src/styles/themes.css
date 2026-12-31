@@ -25,7 +25,7 @@
   --color-primary: #ff7d00;
   --color-secondary: #15616d;
 
-  --color-border: var(--vt-c-divider-light-2);
+  --color-border: var(--color-bg);
   --color-border-hover: var(--vt-c-divider-light-1);
 }
 
@@ -62,6 +62,6 @@
   --color-secondary: #15616d;
   --color-secondary-hover: #15616d;
 
-  --color-border: var(--vt-c-divider-light-2);
+  --color-border: var(--color-bg);
   --color-border-hover: var(--vt-c-divider-light-1);
 }
