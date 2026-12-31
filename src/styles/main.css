@@ -140,10 +140,23 @@ hr {
   min-height: 100vh;
 }
 
-.container {
-  max-width: 1240px;
+.content-section {
   padding: var(--gap-l);
   width: 100%;
+}
+
+.content-section--row {
+  display: flex;
+}
+
+.content-section--grid {
+  display: grid;
+  gap: var(--gap-l);
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.container {
+  max-width: 1240px;
 }
 
 .picture {

@@ -15,7 +15,7 @@ console.log('About page loaded');
     title={aboutPage.frontmatter.title}
     description={aboutPage.frontmatter.description}
   >
-    <section class="container">
+    <section class="content-section container">
       <img src={authorImg.src} class="picture" />
       <Fragment set:html={compiledPage} />
     </section>

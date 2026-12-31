@@ -1,5 +1,5 @@
 <template>
-  <section class="container">
+  <section class="content-section">
     <h1>Heading 1, a page title or largest heading</h1>
     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
 

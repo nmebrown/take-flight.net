@@ -1,5 +1,5 @@
 <template>
-  <section class="page-header container">
+  <section class="content-section">
     <h1>{{ title }}</h1>
     <p class="meta">{{ meta }}</p>
     <p class="description">{{ description }}</p>
