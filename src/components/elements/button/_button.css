@@ -1,17 +1,17 @@
 .button {
   display: inline-block;
   cursor: pointer;
-  font-family: var(--brand-base-font);
+  font-family: var(--base-font);
   font-weight: 700;
   line-height: 1.2;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   width: auto;
 
-  background: #eee;
+  background: var(--color-bg);
   border: 1px solid currentColor;
   border-radius: 4px;
-  color: var(--brand-blue);
+  color: var(--color-text-contrast);
   margin: 0;
   padding: 0.4em 0.8em;
   transition: all ease 0.2s;
@@ -35,14 +35,15 @@
 
 /* Button Types */
 .button--primary {
-  background-color: var(--brand-blue);
-  color: #fff;
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-text-inverse);
 }
 
 .button--secondary {
-  background-color: #fff;
-  border-color: var(--brand-blue);
-  color: var(--brand-dkblue);
+  background-color: var(--color-secondary);
+  border-color: var(--color-secondary);
+  color: var(--color-text-inverse);
 }
 
 .button--link {
@@ -50,23 +51,25 @@
   border: 0;
   border-bottom: 2px solid transparent;
   border-radius: 0;
-  color: var(--brand-dkblue);
+  color: var(--color-primary);
   padding: 0 2px;
 }
 
 @media (hover: hover) {
   .button--primary:hover {
-    background-color: var(--brand-dkblue);
-    color: #fff;
+    background-color: var(--color-bg-primary);
+    border-color: var(--color-bg-primary);
+    color: var(--color-text-inverse);
   }
 
   .button--secondary:hover {
-    background-color: var(--brand-blue);
-    color: #fff;
+    background-color: var(--color-bg-secondary);
+    border-color: var(--color-bg-secondary);
+    color: var(--color-text-inverse);
   }
 
   .button--link:hover {
     background-color: transparent;
-    border-bottom: 2px solid var(--brand-blue);
+    border-bottom: 2px solid var(--color-text-contrast);
   }
 }

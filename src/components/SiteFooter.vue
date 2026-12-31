@@ -10,7 +10,7 @@
 <style>
 footer {
   background-color: var(--color-bg-inverse);
-  padding: 4em 1em 1em;
+  padding: 4em 2em 1em;
   margin-top: auto;
 }
 

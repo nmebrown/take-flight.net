@@ -1,7 +1,11 @@
 <template>
-  <section class="home container">
+  <Banner theme="primary">
+    <h1 class="banner__title">Welcome, <a>kestrel</a></h1>
+    <p>Portfolio & design system showcase for Cole Brown</p>
+  </Banner>
+
+  <section class="container">
     <h2>About</h2>
-    <div class="separator"></div>
     <p>
       I have over 15 years of web design experience and am always looking for new opportunities to
       expand my skills. I specialize in creating custom Drupal and Wordpress themes for non-profit
@@ -19,9 +23,6 @@
   </section>
 </template>
 
-<style>
-@media (min-width: 1024px) {
-  .home {
-  }
-}
-</style>
+<script setup>
+import Banner from "@/components/patterns/banner/Banner.vue";
+</script>

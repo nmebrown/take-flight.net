@@ -1,27 +1,21 @@
 <template>
   <header class="header">
-    <div class="top-bar">
-      <nav class="nav container">
-        <a href="/" class="home-link">
-          <img
-            :src="logoImg.src"
-            alt="A logomark with lowercase T and F characters crossed with an orange feather"
-            class="logo"
-          />
-        </a>
+    <nav class="nav">
+      <a href="/">
+        <img
+          :src="logoImg.src"
+          alt="A logomark with lowercase T and F characters crossed with an orange feather"
+          class="logo"
+        />
+      </a>
 
-        <ul class="main-menu">
-          <li><a href="/">Home</a></li>
-          <li><a href="/about">About</a></li>
-          <li><a href="/work">Work</a></li>
-          <li><a href="/contact">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-
-    <div class="container intro">
-      My name is Cole Brown<br />and I <span>design & code</span> websites!
-    </div>
+      <ul class="main-menu">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/work">Work</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
   </header>
 </template>
 
@@ -30,15 +24,9 @@ import logoImg from '@/images/logo.png';
 </script>
 
 <style>
-header {
-  background-color: var(--color-bg-inverse);
-  padding: 0 0 3em;
-}
-
-.top-bar {
-  background-color: rgba(255, 255, 255, 0.6);
-  margin: 0 0 3em;
-  padding: 1em;
+.header {
+  background-color: var(--color-bg);
+  padding: .6em 2em;
   width: 100%;
 }
 
@@ -46,15 +34,17 @@ header {
   display: flex;
   justify-content: center;
   margin: 0 auto;
+  position: relative;
 }
 
 .logo {
   box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
   border-radius: 50%;
   display: block;
-  margin: -1em 0 -4em;
   height: auto;
   width: 100px;
+  position: absolute;
+  top: -8px;
 }
 
 .main-menu {
@@ -67,12 +57,12 @@ header {
 }
 
 .main-menu a {
-  color: var(--color-bg-primary);
+  color: var(--color-bg-inverse);
   font-weight: 600;
   text-decoration: none;
   text-transform: uppercase;
 
-  background: rgba(255, 255, 255, 0.5);
+  background: var(--color-bg);
   border: 0;
   display: block;
   margin: 0;
@@ -83,17 +73,6 @@ header {
 .main-menu a:hover {
   background-color: var(--white);
   border: 0;
-}
-
-.intro {
-  border: 0;
-  color: var(--color-text-inverse);
-  font-family: var(--header-font);
-  font-size: 48px;
-  line-height: 1.2;
-  margin: 0;
-  text-align: center;
-  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.6);
 }
 
 @media (min-width: 1024px) {
