@@ -1,0 +1,48 @@
+.banner {
+  padding: 4em 2em;
+}
+
+.banner__meta {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* Banner Themes */
+.banner--default {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+
+  .banner__title {
+    color: var(--color-text-contrast);
+  }
+
+  .banner__meta {
+    color: var(--color-text-contrast);
+  }
+}
+
+.banner--primary {
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-inverse-contrast);
+
+  .banner__title {
+    color: var(--color-text-inverse-contrast);
+  }
+
+  .banner__meta {
+    color: var(--color-text-inverse-contrast);
+  }
+}
+
+.banner--secondary {
+  background-color: var(--color-bg-secondary);
+  color: var(--color-text-inverse);
+
+  .banner__title {
+    color: var(--color-text-inverse);
+  }
+
+  .banner__meta {
+    color: var(--color-text-inverse);
+  }
+}

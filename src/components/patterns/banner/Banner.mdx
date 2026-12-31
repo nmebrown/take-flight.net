@@ -1,0 +1,22 @@
+import { Canvas, Meta, Controls } from '@storybook/addon-docs/blocks';
+
+import * as BannerStories from './Banner.stories';
+
+<Meta of={BannerStories} />
+
+### Patterns
+
+# Banners
+
+A banner is a pattern that displays information as a visual, attention-grabbing pattern for important announcements. A banner typically includes a title, a short summary, a call-to-action button, and an image.
+
+<Canvas of={BannerStories.Default} />
+
+<Controls />
+
+## Banner Themes
+
+The banner theme can be set with a `theme` property of `default`, `primary` or `secondary`. `default` is the default value.
+
+<Canvas of={BannerStories.Primary} />
+<Canvas of={BannerStories.Secondary} />
