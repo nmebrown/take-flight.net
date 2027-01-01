@@ -10,10 +10,12 @@
       </a>
 
       <ul class="main-menu">
-        <li><a href="/">Home</a></li>
-        <li><a href="/about">About</a></li>
-        <li><a href="/work">Work</a></li>
+        <li><a href="/about" class="button">About</a></li>
+        <li><a href="/work" class="button">Work</a></li>
+        <li><a href="#contact" class="button">Contact</a></li>
       </ul>
+
+      <ThemeSwitcher />
     </nav>
   </header>
 </template>
@@ -25,6 +27,8 @@ export default {
 </script>
 
 <script setup>
+import ThemeSwitcher from '@/components/patterns/theme-switcher/ThemeSwitcher.vue';
+
 import logoImg from '@/images/logo.png';
 
 import './_site-header.css';

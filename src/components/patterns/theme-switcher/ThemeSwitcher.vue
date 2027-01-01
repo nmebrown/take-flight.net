@@ -1,9 +1,9 @@
 <template>
   <div class="theme-switcher">
-    <tfButton type="default" size="small" class="theme-switcher__toggle">
+    <tfButton type="default" size="small" class="theme-switcher__toggle" @click="openDropdown">
       <span>{{ currentTheme }}</span>
     </tfButton>
-    <div class="theme-switcher__dropdown" :class="isOpen ? 'is-open' : ''">
+    <div :class="['theme-switcher__dropdown', isOpen ? 'is-open' : '']">
       <ul class="theme-switcher__list">
         <li v-for="(theme, index) in themes" :key="index">
           <a href="#" @click.prevent="setTheme(theme.label, theme.id)">
@@ -22,25 +22,36 @@ export default {
 </script>
 
 <script setup>
+import { ref } from 'vue';
+
 import tfButton from '@/components/elements/button/Button.vue';
 
 import './_theme-switcher.css';
 
 const emit = defineEmits(['click']);
 
-const themes = [
+const themes = ref([
   { label: 'kestrel' },
   { label: 'bluebird' },
   { label: 'goldfinch' },
   { label: 'cardinal' },
-];
+]);
 
-let currentTheme = 'kestrel';
+// Theme dropdown toggle
+var isOpen = false;
+
+const openDropdown = () => {
+  isOpen = !isOpen;
+  console.log('Dropdown toggled', isOpen);
+};
+
+// Update current theme with selection
+var currentTheme = 'kestrel';
 
 const setTheme = () => {
   emit('click');
   console.log('Setting theme');
-  // currentTheme = ;
-  console.log(currentTheme);
+  // this.theme.label = currentTheme;
+  console.log('Setting theme', currentTheme);
 };
 </script>

@@ -6,7 +6,7 @@
 .theme-switcher__toggle {
   background-color: var(--color-bg-contrast);
   padding: var(--gap-s);
-  padding-left: calc(var(--gap-s) + 2px);
+  padding-left: calc(var(--gap-s) + 3px);
   padding-right: calc(var(--gap-s) + 6px);
 
   &:hover {
@@ -40,6 +40,12 @@
   top: calc(100% + 4px);
   right: 0;
   width: auto;
+
+  display: none;
+
+  &.is-open {
+    display: block;
+  }
 }
 
 .theme-switcher__list {
