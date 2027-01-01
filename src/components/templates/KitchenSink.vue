@@ -144,19 +144,19 @@
     <h5>Cards</h5>
 
     <div class="content-section--grid">
-      <tfCard 
+      <tfCard
         :title="'Card title'"
         :description="'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed congue mi vitae nisi dictum, ac pellentesque dolor sodales.'"
-        :buttons="[{ label: 'Button', type: 'primary'}]"
+        :buttons="[{ label: 'Button', type: 'primary' }]"
       />
-      <tfCard 
+      <tfCard
         :title="'Card title'"
         :description="'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed congue mi vitae nisi dictum, ac pellentesque dolor sodales. Praesent non magna faucibus, gravida nisl et, dapibus ex. '"
       />
-      <tfCard 
+      <tfCard
         :title="'Card title'"
         :description="'Lorem ipsum dolor sit amet, consectetur adipiscing elit.'"
-        :buttons="[{ label: 'Button', }]"
+        :buttons="[{ label: 'Button' }]"
       />
     </div>
   </section>

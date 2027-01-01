@@ -1,22 +1,20 @@
 <template>
   <tfBanner theme="primary" class="banner--hero">
     <h1 class="banner__title">Welcome, <a>kestrel</a></h1>
-    <div class="content-section">
-      Portfolio & design system showcase for Cole Brown
-    </div>
+    <div class="content-section">Portfolio & design system showcase for Cole Brown</div>
   </tfBanner>
 
   <tfBanner :title="'A living design system for Take Flight'" theme="default">
     <div class="content-section--grid">
-      <tfCard 
+      <tfCard
         :title="'Built in Vue and CSS'"
         :description="'Web basics rock and frameworks are out'"
       />
-      <tfCard 
+      <tfCard
         :title="'Content through Astro'"
         :description="'Static sites are the best, but I can integrate with Drupal, Wordpress, Shopify, and more'"
       />
-      <tfCard 
+      <tfCard
         :title="'Components on Storybook'"
         :description="'Maintenance and reuse are always cool'"
       />
@@ -40,14 +38,13 @@
 
   <tfBanner :title="'Contact'" theme="default">
     <div class="content-section--grid">
-      <tfBanner style="padding: 0; grid-column: span 2;">
+      <tfBanner style="padding: 0; grid-column: span 2">
         <p>
-          Looking for an experienced front-end developer to join your team on a full-time or contract basis? I'm always interested in hearing about new opportunities. Give me a shout!
+          Looking for an experienced front-end developer to join your team on a full-time or
+          contract basis? I'm always interested in hearing about new opportunities. Give me a shout!
         </p>
       </tfBanner>
-      <tfCard 
-        :title="'Find me online'"
-      >
+      <tfCard :title="'Find me online'">
         <ul>
           <li><a href="tf-resume-2015.pdf" class="button button--link">Resume</a></li>
           <li><a href="mailto:nmebrown@gmail.com" class="button button--link">Email</a></li>

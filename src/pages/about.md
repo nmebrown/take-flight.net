@@ -1,7 +1,7 @@
 ---
 title: About Cole
-author: 
-description: 
+author:
+description:
 ---
 
 Hello! My name is Cole Brown and this is my online portfolio. I'm a front-end developer from San Francisco, California, currently based in Vancouver, British Columbia.

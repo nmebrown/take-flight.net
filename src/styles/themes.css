@@ -36,7 +36,6 @@
  * These themes are defined based off the Radix UI Scale convention:
  * https://www.radix-ui.com/docs/colors/palette-composition/understanding-the-scale */
 
-
 .kestrel {
   /* App background */
   --color-bg: #f5eadb;
@@ -59,7 +58,7 @@
   /* Solid backgrounds */
   --color-primary: #ff7d00;
   --color-secondary: #15616d;
-  
+
   /* Solid background states (hover, active, disabled) */
   --color-primary-hover: #ff7d00;
   --color-secondary-hover: #15616d;
