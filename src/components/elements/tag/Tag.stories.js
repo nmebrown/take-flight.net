@@ -24,6 +24,13 @@ const meta = preview.meta({
   },
 });
 
+export const Default = meta.story({
+  args: {
+    label: 'Tag',
+    theme: 'default',
+  },
+});
+
 export const Primary = meta.story({
   args: {
     label: 'Tag',

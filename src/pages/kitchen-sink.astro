@@ -1,10 +1,16 @@
 ---
 import SiteLayout from '@/layouts/SiteLayout.astro';
+import PageTemplate from "@/components/templates/page-template/PageTemplate.vue";
+
 import KitchenSink from "@/components/templates/KitchenSink.vue";
 
 console.log('Kitchen sink page loaded');
 ---
 <SiteLayout>
   <title slot="head">Kitchen Sink | Take Flight</title>
-  <KitchenSink />
+  <PageTemplate
+    title="Kitchen Sink"
+  >
+    <KitchenSink />
+  </PageTemplate>
 </SiteLayout>

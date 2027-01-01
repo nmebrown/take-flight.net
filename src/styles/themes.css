@@ -8,27 +8,11 @@
   --gap-l: 24px;
   --gap-xl: 32px;
 
-  --site-gutter: 24px;
+  --site-gutter: 32px;
 
   /* Common colours */
   --white: #fff;
   --black: #222;
-
-  --color-bg: #f5eadb;
-  --color-bg-contrast: #fffcf8;
-  --color-bg-primary: #78290f;
-  --color-bg-secondary: #0d3d45;
-
-  --color-text: #541d0a;
-  --color-text-contrast: #882e10;
-  --color-text-inverse: var(--white);
-  --color-text-inverse-contrast: var(--color-bg);
-
-  --color-primary: #ff7d00;
-  --color-secondary: #15616d;
-
-  --color-border: var(--color-bg);
-  --color-border-hover: var(--vt-c-divider-light-1);
 }
 
 /*@media (prefers-color-scheme: dark) {
@@ -48,22 +32,43 @@
   }
 }*/
 
+/** 
+ * These themes are defined based off the Radix UI Scale convention:
+ * https://www.radix-ui.com/docs/colors/palette-composition/understanding-the-scale */
+
+
 .kestrel {
+  /* App background */
   --color-bg: #f5eadb;
+
+  /* Subtle backgrounds */
   --color-bg-contrast: #fffcf8;
+
+  /* UI element background */
   --color-bg-primary: #78290f;
   --color-bg-secondary: #0d3d45;
 
-  --color-text: #541d0a;
-  --color-text-contrast: #882e10;
-  --color-text-inverse: var(--white);
-  --color-text-inverse-contrast: var(--color-bg);
+  /* UI element background states (hover, active, disabled) */
 
+  /* Borders and separators */
+  --color-border: #e0cbae;
+
+  /* Borders and separator states (hover, active, disabled) */
+  --color-border-hover: var(--color-border);
+
+  /* Solid backgrounds */
   --color-primary: #ff7d00;
-  --color-primary-hover: #ff7d00;
   --color-secondary: #15616d;
+  
+  /* Solid background states (hover, active, disabled) */
+  --color-primary-hover: #ff7d00;
   --color-secondary-hover: #15616d;
 
-  --color-border: var(--color-bg);
-  --color-border-hover: var(--vt-c-divider-light-1);
+  /* Low-contrast text */
+  --color-text-contrast: #882e10;
+  --color-text-inverse-contrast: var(--color-bg);
+
+  /* High-contrast text */
+  --color-text: #541d0a;
+  --color-text-inverse: var(--white);
 }

@@ -1,6 +1,6 @@
 .footer {
   background-color: var(--color-bg-secondary);
-  padding: 4em 2em 1em;
+  padding: calc(var(--site-gutter) * 4) var(--site-gutter) var(--site-gutter);
   margin-top: auto;
 }
 

@@ -112,6 +112,7 @@
     <div class="button-group">
       <tfTag :label="'Primary tag'" theme="primary" />
       <tfTag :label="'Secondary tag'" theme="secondary" />
+      <tfTag :label="'Default tag'" theme="default" />
     </div>
 
     <hr />

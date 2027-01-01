@@ -1,6 +1,6 @@
 .header {
   background-color: var(--color-bg);
-  padding: 0.6em var(--gap-l);
+  padding: 0.6em var(--site-gutter);
   width: 100%;
 }
 

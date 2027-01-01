@@ -25,7 +25,7 @@ const props = defineProps({
     type: String,
     default: 'default',
     validator: function (value) {
-      return ['primary', 'secondary'].indexOf(value) !== -1;
+      return ['default', 'primary', 'secondary'].indexOf(value) !== -1;
     },
   },
   size: {

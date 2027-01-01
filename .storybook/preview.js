@@ -15,4 +15,10 @@ export default definePreview({
       },
     },
   },
+  decorators: [
+    (story) => ({
+      components: { story },
+      template: '<div class="kestrel"><story /></div>',
+    }),
+  ],
 });
