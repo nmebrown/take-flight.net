@@ -71,3 +71,39 @@
   --color-text: #541d0a;
   --color-text-inverse: var(--white);
 }
+
+.bluebird {
+  /* App background */
+  --color-bg: #eaf1fa;
+
+  /* Subtle backgrounds */
+  --color-bg-contrast: #f8fcff;
+
+  /* UI element background */
+  --color-bg-primary: #1d4983;
+  --color-bg-secondary: #122e53;
+
+  /* UI element background states (hover, active, disabled) */
+
+  /* Borders and separators */
+  --color-border: #c1d6f1;
+
+  /* Borders and separator states (hover, active, disabled) */
+  --color-border-hover: var(--color-border);
+
+  /* Solid backgrounds */
+  --color-primary: #4173b4;
+  --color-secondary: #ff5964;
+
+  /* Solid background states (hover, active, disabled) */
+  --color-primary-hover: #4173b4;
+  --color-secondary-hover: #ff5964;
+
+  /* Low-contrast text */
+  --color-text-contrast: #1d4983;
+  --color-text-inverse-contrast: var(--color-bg);
+
+  /* High-contrast text */
+  --color-text: #0e2441;
+  --color-text-inverse: var(--white);
+}
