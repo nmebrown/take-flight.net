@@ -1,5 +1,5 @@
 .card {
-  padding: var(--gap-l);
+  padding: var(--gap-xl) var(--gap-l);
 }
 
 .card__meta {

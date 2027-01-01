@@ -139,7 +139,26 @@
     <tfButton :label="'Secondary button'" type="secondary" />
   </tfBanner>
 
-  <br />
+  <section class="content-section">
+    <h5>Cards</h5>
+
+    <div class="content-section--grid">
+      <tfCard 
+        :title="'Card title'"
+        :description="'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed congue mi vitae nisi dictum, ac pellentesque dolor sodales.'"
+        :buttons="[{ label: 'Button', type: 'primary'}]"
+      />
+      <tfCard 
+        :title="'Card title'"
+        :description="'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed congue mi vitae nisi dictum, ac pellentesque dolor sodales. Praesent non magna faucibus, gravida nisl et, dapibus ex. '"
+      />
+      <tfCard 
+        :title="'Card title'"
+        :description="'Lorem ipsum dolor sit amet, consectetur adipiscing elit.'"
+        :buttons="[{ label: 'Button', }]"
+      />
+    </div>
+  </section>
 </template>
 
 <script setup>
@@ -147,4 +166,5 @@ import tfButton from '@/components/elements/button/Button.vue';
 import tfTag from '@/components/elements/tag/Tag.vue';
 
 import tfBanner from '@/components/patterns/banner/Banner.vue';
+import tfCard from '@/components/patterns/card/Card.vue';
 </script>

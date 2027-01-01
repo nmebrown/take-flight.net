@@ -1,5 +1,5 @@
 .banner {
-  padding: calc(var(--gap-l) * 2) var(--gap-l);
+  padding: calc(var(--gap-l) * 2) var(--site-gutter);
 }
 
 .banner__meta {
@@ -44,5 +44,21 @@
 
   .banner__meta {
     color: var(--color-text-inverse);
+  }
+}
+
+.banner--hero {
+  display: flex;
+  align-items: flex-end;
+  min-height: 480px;
+  padding: calc(var(--gap-l) * 4) var(--site-gutter) calc(var(--gap-l) * 2);
+
+  .banner__title {
+    font-size: 12vw;
+    margin-bottom: 0;
+
+    a {
+      text-decoration: underline;
+    }
   }
 }
