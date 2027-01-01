@@ -1,6 +1,6 @@
 <template>
   <button type="button" :class="['button', classes]" @click="onClick">
-    {{ label }}
+    <slot>{{ label }}</slot>
   </button>
 </template>
 
