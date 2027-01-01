@@ -22,21 +22,9 @@ export default {
 </script>
 
 <script setup>
-import { ref } from 'vue';
-
 import tfButton from '@/components/elements/button/Button.vue';
 
 import './_theme-switcher.css';
-
-const props = defineProps({
-  currentTheme: {
-    type: String,
-  },
-  themes: {
-    type: Array,
-    default: () => [],
-  },
-});
 
 const emit = defineEmits(['click']);
 
@@ -51,8 +39,8 @@ let currentTheme = 'kestrel';
 
 const setTheme = () => {
   emit('click');
-  console.log('Setting theme: ' + ref(theme.label))
+  console.log('Setting theme');
   // currentTheme = ;
-  console.log(currentTheme)
+  console.log(currentTheme);
 };
 </script>

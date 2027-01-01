@@ -5,7 +5,10 @@ const meta = preview.meta({
   title: 'Patterns/Theme Switcher',
   component: ThemeSwitcher,
   argTypes: {
-    themes: { control: { type: 'select' }, options: ['kestrel', 'bluebird', 'goldfinch', 'cardinal'] },
+    themes: {
+      control: { type: 'select' },
+      options: ['kestrel', 'bluebird', 'goldfinch', 'cardinal'],
+    },
   },
   parameters: {
     docs: {
