@@ -1,14 +1,20 @@
 <template>
-  <tfBanner :title="'New/Mode'" :meta="'Meta'" :description="'Project description'" theme="default">
-  </tfBanner>
-  <tfBanner :title="'iamota'" :meta="'Meta'" :description="'Project description'" theme="secondary">
-  </tfBanner>
   <tfBanner
-    :title="'Raised Eyebrow'"
-    :meta="'Meta'"
+    :title="'New/Mode'"
+    :meta="'March 2021 - Present'"
     :description="'Project description'"
     theme="default"
   >
+  </tfBanner>
+  <tfBanner
+    :title="'iamota'"
+    :meta="'February 2016 - February 2021'"
+    :description="'Project description'"
+    theme="secondary"
+  >
+  </tfBanner>
+  <tfBanner :title="'Raised Eyebrow'" :meta="'April 2014 - November 2014'" theme="default">
+    <p>Project description</p>
     <div class="content-section--grid container">
       <tfCard
         :title="'Save the Howe Sound'"
@@ -41,12 +47,8 @@
       />
     </div>
   </tfBanner>
-  <tfBanner
-    :title="'Take Flight'"
-    :meta="'Meta'"
-    :description="'Project description'"
-    theme="primary"
-  >
+  <tfBanner :title="'Take Flight'" :meta="'January 2004 - Present'" theme="primary">
+    <p>Project description</p>
     <div class="content-section--grid container">
       <tfCard
         :title="'Take Flight'"
@@ -57,10 +59,10 @@
   </tfBanner>
   <tfBanner
     :title="'Asexual Visibility & Education Network'"
-    :meta="'Meta'"
-    :description="'Project description'"
+    :meta="'December 2006 - Present'"
     theme="secondary"
   >
+    <p>Project description</p>
     <div class="content-section--grid container">
       <tfCard
         :title="'AVEN'"
@@ -69,7 +71,8 @@
       />
     </div>
   </tfBanner>
-  <tfBanner :title="'Noomii'" :meta="'Meta'" :description="'Project description'" theme="default">
+  <tfBanner :title="'Noomii'" :meta="'February 2011 - April 2014'" theme="default">
+    <p>Project description</p>
     <div class="content-section--grid container">
       <tfCard
         :title="'Noomii.com'"
