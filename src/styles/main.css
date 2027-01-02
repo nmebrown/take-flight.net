@@ -146,6 +146,11 @@ hr {
   margin: var(--site-gutter) 0;
 }
 
+img {
+  max-width: 100%;
+  width: auto;
+}
+
 /* Layout styles */
 .site-layout {
   display: flex;
@@ -165,7 +170,7 @@ hr {
 .content-section--grid {
   display: grid;
   gap: var(--site-gutter);
-  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
 }
 
 .container {

@@ -7,6 +7,11 @@
         {{ description }}
       </slot>
     </div>
+    <div v-if="slots.media || imgSrc" class="banner__media">
+      <slot name="media">
+        <img v-if="imgSrc" :src="imgSrc" class="banner__image" />
+      </slot>
+    </div>
   </section>
 </template>
 
@@ -17,7 +22,7 @@ export default {
 </script>
 
 <script setup>
-import { computed } from 'vue';
+import { computed, useSlots } from 'vue';
 
 import Heading from '@/components/elements/heading/Heading.vue';
 
@@ -33,6 +38,9 @@ const props = defineProps({
   meta: {
     type: String,
   },
+  imgSrc: {
+    type: String,
+  },
   theme: {
     type: String,
     default: 'default',
@@ -42,7 +50,10 @@ const props = defineProps({
   },
 });
 
+const slots = useSlots();
+
 const classes = computed(() => ({
   [`banner--${props.theme || 'default'}`]: true,
+  [`banner--has-media`]: (slots.media || props.imgSrc),
 }));
 </script>

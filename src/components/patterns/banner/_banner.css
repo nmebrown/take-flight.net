@@ -7,6 +7,13 @@
   font-weight: 700;
 }
 
+.banner__image {
+  background: var(--color-bg-contrast);
+  border-radius: 4px;
+  padding: var(--gap-s);
+  width: 100%;
+}
+
 /* Banner Themes */
 .banner--default {
   background-color: var(--color-bg);
@@ -47,6 +54,30 @@
   }
 }
 
+/* Banner Media */
+.banner--has-media {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: auto auto 1fr;
+  grid-auto-flow: dense;
+  gap: 0 var(--site-gutter);
+
+  .banner__title,
+  .banner__meta {
+    grid-column: 1;
+  }
+
+  .banner__content {
+    grid-column: 1;
+  }
+
+  .banner__media {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+  }
+}
+
+/* Banner Variants - Hero */
 .banner--hero {
   display: flex;
   align-items: flex-end;

@@ -9,12 +9,12 @@
   <tfBanner
     :title="'iamota'"
     :meta="'February 2016 - February 2021'"
-    :description="'Project description'"
+    :description="'Lead front-end team in interface development in an agile workflow; architected a reusable pattern and code library based on future-focused development practices for Wordpress; provided performance audits for ecommerce websites; regularly reviewed HTML and CSS to ensure quality.'"
     theme="secondary"
   >
   </tfBanner>
   <tfBanner :title="'Raised Eyebrow'" :meta="'April 2014 - November 2014'" theme="default">
-    <p>Project description</p>
+    <p>Took designs and turned them into fully responsive themes for seven Wordpress and Drupal sites; performed cross-browser maintenance for clients that included CMS, module, and interface updates; worked with NPM, Bower, and Grunt to serve code.</p>
     <div class="content-section--grid container">
       <tfCard
         :title="'Save the Howe Sound'"
@@ -48,38 +48,25 @@
     </div>
   </tfBanner>
   <tfBanner :title="'Take Flight'" :meta="'January 2004 - Present'" theme="primary">
-    <p>Project description</p>
-    <div class="content-section--grid container">
+    <p>Personal freelance company for development services. Supported a variety of small to large sites in their front end and user experience needs.</p>
+    <template #media>
       <tfCard
-        :title="'Take Flight'"
-        :img-src="tfImg.src"
-        :buttons="[{ label: 'Visit site', type: 'link', link: 'http://www.take-flight.net' }]"
+        :title="'Explore design system'"
+        :description="'Documentation and component showcase available through Storybook, with visual regression testing through Chromatic.'"
+        :buttons="[{ label: 'Visit site', type: 'primary', link: 'http://www.take-flight.net' }]"
       />
-    </div>
+    </template>
   </tfBanner>
   <tfBanner
     :title="'Asexual Visibility & Education Network'"
     :meta="'December 2006 - Present'"
+    :description="'Project description'"
+    :img-src="avenImg.src"
     theme="secondary"
   >
-    <p>Project description</p>
-    <div class="content-section--grid container">
-      <tfCard
-        :title="'AVEN'"
-        :img-src="avenImg.src"
-        :buttons="[{ label: 'Visit site', type: 'link', link: 'http://www.asexuality.org' }]"
-      />
-    </div>
   </tfBanner>
-  <tfBanner :title="'Noomii'" :meta="'February 2011 - April 2014'" theme="default">
-    <p>Project description</p>
-    <div class="content-section--grid container">
-      <tfCard
-        :title="'Noomii.com'"
-        :img-src="noomiiImg.src"
-        :buttons="[{ label: 'Visit site', type: 'link', link: 'http://www.noomii.com' }]"
-      />
-    </div>
+  <tfBanner :title="'Noomii'" :meta="'February 2011 - April 2014'" :img-src="noomiiImg.src" theme="default">
+    <p>Completed two website revisions: first revision (2011) improved server loads by 90% and improved APDEX score from 85 to 94; second revision (2013) added fully-responsive features; optimized SEO, built brand identity on social media, and performed user testing.</p>
   </tfBanner>
 </template>
 
