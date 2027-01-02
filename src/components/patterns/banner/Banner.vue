@@ -54,6 +54,6 @@ const slots = useSlots();
 
 const classes = computed(() => ({
   [`banner--${props.theme || 'default'}`]: true,
-  [`banner--has-media`]: (slots.media || props.imgSrc),
+  [`banner--has-media`]: slots.media || props.imgSrc,
 }));
 </script>
