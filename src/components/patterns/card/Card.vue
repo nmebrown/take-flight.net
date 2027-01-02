@@ -1,5 +1,6 @@
 <template>
   <section :class="['card', classes]">
+    <img v-if="imgSrc" :src="imgSrc" class="card__image" />
     <tfHeading v-if="title" :label="title" :heading-type="'h3'" class="card__title" />
     <p v-if="meta" class="card__meta">{{ meta }}</p>
     <div class="card__content">
@@ -41,6 +42,9 @@ const props = defineProps({
     type: String,
   },
   meta: {
+    type: String,
+  },
+  imgSrc: {
     type: String,
   },
   buttons: {

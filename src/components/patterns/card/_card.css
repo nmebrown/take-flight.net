@@ -7,6 +7,10 @@
   font-weight: 700;
 }
 
+.card__image {
+  max-width: 100%;
+}
+
 .card__buttons {
   margin-top: var(--gap-m);
 }

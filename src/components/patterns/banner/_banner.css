@@ -1,5 +1,5 @@
 .banner {
-  padding: calc(var(--gap-l) * 2) var(--site-gutter);
+  padding: calc(var(--site-gutter) * 2) var(--site-gutter);
 }
 
 .banner__meta {
@@ -51,7 +51,7 @@
   display: flex;
   align-items: flex-end;
   min-height: 480px;
-  padding: calc(var(--gap-l) * 4) var(--site-gutter) calc(var(--gap-l) * 2);
+  padding: calc(var(--site-gutter) * 4) var(--site-gutter) var(--site-gutter);
 
   .banner__title {
     font-size: 12vw;

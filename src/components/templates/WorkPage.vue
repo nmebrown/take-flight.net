@@ -1,116 +1,95 @@
 <template>
-  <section class="content-section container">
-    <div class="showcase">
-      <div class="card featured howesound">
-        <a href="http://www.sustainablehowesound.ca" target="_blank">
-          <h4>Save the Howe Sound</h4>
-        </a>
-      </div>
-      <div class="card htc">
-        <a href="http://www.houstontrust.com" target="_blank">
-          <h4>Houston Trust Company</h4>
-        </a>
-      </div>
-      <div class="card salishsea">
-        <a href="http://www.salishseaaction.org" target="_blank">
-          <h4>Save the Salish Sea</h4>
-        </a>
-      </div>
-      <div class="card tal">
-        <a href="http://www.thealbertalibrary.ab.ca" target="_blank">
-          <h4>The Alberta Library</h4>
-        </a>
-      </div>
-      <div class="card bctransplant">
-        <a href="http://www.transplant.bc.ca" target="_blank">
-          <h4>BC Transplant</h4>
-        </a>
-      </div>
-      <div class="card tf">
-        <a href="http://www.take-flight.net" target="_blank">
-          <h4>Take Flight</h4>
-        </a>
-      </div>
-      <div class="card featured noomii">
-        <a href="http://www.noomii.com" target="_blank"><h4>Noomii.com</h4></a>
-      </div>
-      <div class="card aven">
-        <a href="http://www.asexuality.org" target="_blank">
-          <h4>Asexual Visibility & Education Network</h4>
-        </a>
-      </div>
+  <tfBanner :title="'New/Mode'" :meta="'Meta'" :description="'Project description'" theme="default">
+  </tfBanner>
+  <tfBanner :title="'iamota'" :meta="'Meta'" :description="'Project description'" theme="secondary">
+  </tfBanner>
+  <tfBanner
+    :title="'Raised Eyebrow'"
+    :meta="'Meta'"
+    :description="'Project description'"
+    theme="default"
+  >
+    <div class="content-section--grid container">
+      <tfCard
+        :title="'Save the Howe Sound'"
+        :img-src="howesoundImg.src"
+        :buttons="[
+          { label: 'Visit site', type: 'link', link: 'http://www.sustainablehowesound.ca' },
+        ]"
+      />
+      <tfCard
+        :title="'Save the Salish Sea'"
+        :img-src="salishseaImg.src"
+        :buttons="[{ label: 'Visit site', type: 'link', link: 'http://www.salishseaaction.org' }]"
+      />
+      <tfCard
+        :title="'The Alberta Library'"
+        :img-src="talImg.src"
+        :buttons="[
+          { label: 'Visit site', type: 'link', link: 'http://www.thealbertalibrary.ab.ca' },
+        ]"
+      />
+      <tfCard
+        :title="'BC Transplant'"
+        :img-src="bctransplantImg.src"
+        :buttons="[{ label: 'Visit site', type: 'link', link: 'http://www.transplant.bc.ca' }]"
+      />
+      <tfCard
+        :title="'Houston Trust Company'"
+        :img-src="htcImg.src"
+        :buttons="[{ label: 'Visit site', type: 'link', link: 'http://www.houstontrust.com' }]"
+      />
     </div>
-  </section>
+  </tfBanner>
+  <tfBanner
+    :title="'Take Flight'"
+    :meta="'Meta'"
+    :description="'Project description'"
+    theme="primary"
+  >
+    <div class="content-section--grid container">
+      <tfCard
+        :title="'Take Flight'"
+        :img-src="tfImg.src"
+        :buttons="[{ label: 'Visit site', type: 'link', link: 'http://www.take-flight.net' }]"
+      />
+    </div>
+  </tfBanner>
+  <tfBanner
+    :title="'Asexual Visibility & Education Network'"
+    :meta="'Meta'"
+    :description="'Project description'"
+    theme="secondary"
+  >
+    <div class="content-section--grid container">
+      <tfCard
+        :title="'AVEN'"
+        :img-src="avenImg.src"
+        :buttons="[{ label: 'Visit site', type: 'link', link: 'http://www.asexuality.org' }]"
+      />
+    </div>
+  </tfBanner>
+  <tfBanner :title="'Noomii'" :meta="'Meta'" :description="'Project description'" theme="default">
+    <div class="content-section--grid container">
+      <tfCard
+        :title="'Noomii.com'"
+        :img-src="noomiiImg.src"
+        :buttons="[{ label: 'Visit site', type: 'link', link: 'http://www.noomii.com' }]"
+      />
+    </div>
+  </tfBanner>
 </template>
 
-<style>
-.showcase {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  grid-gap: var(--gap-l);
-  margin: 0;
-  margin-bottom: var(--gap-l);
-}
+<script setup>
+import tfBanner from '@/components/patterns/banner/Banner.vue';
+import tfCard from '@/components/patterns/card/Card.vue';
 
-.card {
-  aspect-ratio: 16 / 9;
-  background-color: var(--color-bg-contrast);
-  cursor: pointer;
-  margin: 0;
-  position: relative;
-  width: 100%;
-
-  h4 {
-    background: var(--color-bg-contrast);
-    color: var(--color-secondary);
-    margin: 0;
-    padding: var(--gap-s) var(--gap-m);
-    position: absolute;
-    bottom: 0;
-    width: 100%;
-    transition: background 0.5s;
-  }
-
-  &:hover h4 {
-    background: var(--white);
-  }
-
-  &.featured {
-    grid-column: span 2;
-    grid-row: span 2;
-    height: 100%;
-  }
-  &.aven {
-    background: url('@/images/sites/aven.png') no-repeat;
-    background-size: cover;
-  }
-  &.bctransplant {
-    background: url('@/images/sites/bctransplant.png') no-repeat;
-    background-size: cover;
-  }
-  &.howesound {
-    background: url('@/images/sites/howesound.png') no-repeat;
-    background-size: cover;
-  }
-  &.htc {
-    background: url('@/images/sites/htc.png') no-repeat;
-    background-size: cover;
-  }
-  &.noomii {
-    background: url('@/images/sites/noomii.png') no-repeat;
-    background-size: cover;
-  }
-  &.salishsea {
-    background: url('@/images/sites/salishsea.png') no-repeat;
-    background-size: cover;
-  }
-  &.tal {
-    background: url('@/images/sites/tal.png') no-repeat;
-    background-size: cover;
-  }
-  &.tf {
-    background: url('@/images/sites/tf.png') no-repeat;
-    background-size: cover;
-  }
-}
-</style>
+import howesoundImg from '@/images/sites/howesound.png';
+import salishseaImg from '@/images/sites/salishsea.png';
+import talImg from '@/images/sites/tal.png';
+import bctransplantImg from '@/images/sites/bctransplant.png';
+import htcImg from '@/images/sites/htc.png';
+import avenImg from '@/images/sites/aven.png';
+import noomiiImg from '@/images/sites/noomii.png';
+import tfImg from '@/images/sites/tf.png';
+</script>
