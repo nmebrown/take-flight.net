@@ -36,6 +36,7 @@
     <tfButton :label="'Read more'" :link="'/about'" type="primary" />
   </tfBanner>
 
+  <a name="contact" />
   <tfBanner :title="'Contact'" theme="default">
     <div class="content-section--grid">
       <tfBanner style="padding: 0; grid-column: span 2">
